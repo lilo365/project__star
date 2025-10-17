@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body>
+       
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+        
+        <style>
+            :root{--accent:#20c997}
+            body{font-family:'Montserrat', Arial,Helvetica,sans-serif}
+           
+            .navbar-transparent{background:transparent; transition:background .3s}
+            .navbar-scrolled{background:#fff}
+
+            
+            .hero{background:url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1950&q=80') center/cover no-repeat; color:#fff; padding:140px 0 80px}
+            .hero .overlay{background:rgba(0,0,0,0.45); padding:60px 0}
+            .hero h1{letter-spacing:1px}
+
+            .service-icon{font-size:28px; color:var(--accent)}
+
+           
+            .gallery{column-count:3; column-gap:1rem}
+            .gallery .tile{display:inline-block; width:100%; margin:0 0 1rem}
+            .gallery img{width:100%; display:block; border-radius:6px}
+
+      
+        .modal-img{max-width:100%; height:auto}
+
+     
+        .reveal{opacity:0; transform:translateY(12px); transition:opacity .6s ease, transform .6s ease}
+        .reveal.visible{opacity:1; transform:none}
+
+          
+            .band{background-image:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1950&q=60'); background-attachment:fixed; background-size:cover; color:#fff; padding:60px 0}
+            .band .overlay{background:rgba(0,0,0,0.5); padding:40px 0}
+
+            .team img{height:120px; width:120px; object-fit:cover; border-radius:8px}
+            footer{background:#222;color:#bbb;padding:30px 0}
+            .stats .stat{font-size:20px}
+
+          
+            .contact-card{max-width:500px; margin:0 auto; background:#fff; padding:24px; border-radius:8px; box-shadow:0 6px 18px rgba(0,0,0,0.08)}
+
+          
+            @media (max-width: 900px){ .gallery{column-count:2} }
+            @media (max-width: 576px){ .gallery{column-count:1} .hero{padding:80px 0} }
+        </style>
+
+        <nav class="navbar navbar-expand-lg navbar-light navbar-transparent sticky-top">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="#">Creative</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="nav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#team">Team</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+           
+            <header class="hero">
+                <div class="overlay d-flex align-items-center">
+                    <div class="container text-center text-white">
+                        <h1 class="display-5">Creative Agency & Solutions</h1>
+                        <p class="lead">We craft beautiful and modern web experiences.</p>
+                        <a href="#contact" class="btn btn-outline-light btn-lg">Get Started</a>
+                    </div>
+                </div>
+            </header>
+
+      <section id="services" class="py-5">
+  <div class="container">
+    <div class="row text-center mb-4">
+      <div class="col-md-8 mx-auto">
+        <h2>Our Services</h2>
+        <p class="text-muted">We offer modern web design, development and marketing solutions.</p>
+      </div>
+    </div>
+
+    <!-- الصف الأول -->
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="p-4 border rounded d-flex align-items-start gap-3">
+          <div class="service-icon" style="font-size: 2rem;">&#9881;</div>
+          <div>
+            <h5>Design</h5>
+            <p class="text-muted small">Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio, doloremque maiores molestias, vero dolorum facilis non</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="p-4 border rounded d-flex align-items-start gap-3">
+          <div class="service-icon" style="font-size: 2rem;">&#128187;</div>
+          <div>
+            <h5>Development</h5>
+            <p class="text-muted small">Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio, doloremque maiores molestias, vero dolorum facilis non</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="p-4 border rounded d-flex align-items-start gap-3">
+          <div class="service-icon" style="font-size: 2rem;">&#128640;</div>
+          <div>
+            <h5>Marketing</h5>
+            <p class="text-muted small">Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio, doloremque maiores molestias, vero dolorum facilis non</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- الصف الثاني -->
+    <div class="row g-4 mt-3">
+      <div class="col-md-4">
+        <div class="p-4 border rounded d-flex align-items-start gap-3">
+          <div class="service-icon" style="font-size: 2rem;">&#128241;</div>
+          <div>
+            <h5>Strategy</h5>
+            <p class="text-muted small">Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio, doloremque maiores molestias, vero dolorum facilis non</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="p-4 border rounded d-flex align-items-start gap-3">
+          <div class="service-icon" style="font-size: 2rem;">&#128100;</div>
+          <div>
+            <h5>Customer</h5>
+            <p class="text-muted small">Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio, doloremque maiores molestias, vero dolorum facilis non</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="p-4 border rounded d-flex align-items-start gap-3">
+          <div class="service-icon" style="font-size: 2rem;">&#128221;</div>
+          <div>
+            <h5>Content</h5>
+            <p class="text-muted small">Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio, doloremque maiores molestias, vero dolorum facilis non</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<div style="background-color: #bbb;">
+            <section id="portfolio" class="py-5">
+                <div class="container">
+                    <div class="row text-center mb-4">
+                        <div class="col-md-8 mx-auto">
+                            <h2>Our Work</h2>
+                            <p class="text-muted">Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio, doloremque maiores </p>
+                        </div>
+                    </div>
+
+                   <!-- HTML -->
+<div class="text-center my-5">
+  <div class="btn-group custom-btn-group" role="group" aria-label="Basic example">
+    <button type="button" class="btn custom-btn">All</button>
+    <button type="button" class="btn custom-btn">Middle</button>
+    <button type="button" class="btn custom-btn">Right</button>
+    <button type="button" class="btn custom-btn">Left</button>
+  </div>
+</div>
+
+<style>
+  .custom-btn-group .custom-btn {
+    color: black;
+    background-color: transparent;
+    border: none; 
+    padding: 10px 20px;
+    transition: all 0.3s ease;
+    border-radius: 5px;
+  }
+
+  .custom-btn-group .custom-btn:hover,
+  .custom-btn-group .custom-btn:focus,
+  .custom-btn-group .custom-btn:active {
+    color: white;
+    background-color: #007bff;
+    border-radius: 5px;
+  }
+</style>
+
+
+  <h2 class="text-center fw-bold mb-4">Gallery</h2>
+  <div class="row g-3">
+    <div class="col-6 col-md-4 col-lg-3">
+      <img src="img/1a4c8a87-7db0-4c2a-ab46-b4e00caf3bf0.jpg" class="img-fluid rounded shadow-sm" alt="">
+    </div>
+    <div class="col-6 col-md-4 col-lg-3">
+      <img src="img/3e0e7217-de28-4e3f-9b3c-812c30ba78f4.jpg" class="img-fluid rounded shadow-sm" alt="">
+    </div>
+    <div class="col-6 col-md-4 col-lg-3">
+      <img src="img/10 most beautiful places in the world 2022 10 most beautiful places in the world top 10 most beautif.jpg" class="img-fluid rounded shadow-sm" alt="">
+    </div>
+    <div class="col-6 col-md-4 col-lg-3">
+      <img src="img/23f1db16-06a0-4e89-87ae-e071c9ff4741.jpg" class="img-fluid rounded shadow-sm" alt="">
+    </div>
+    <div class="col-6 col-md-4 col-lg-3">
+      <img src="img/45e96606-21f1-4075-9a99-1f3e2e2f07b6.jpg" class="img-fluid rounded shadow-sm" alt="">
+    </div>
+    <div class="col-6 col-md-4 col-lg-3">
+      <img src="img/6f2804f0-9cf0-4c42-b064-7867d1300a12.jpg" class="img-fluid rounded shadow-sm" alt="">
+    </div>
+    <div class="col-6 col-md-4 col-lg-3">
+      <img src="img/7d87713f-7e70-4add-aaa8-88d9b34ab0d2.jpg" class="img-fluid rounded shadow-sm" alt="">
+    </div>
+    <div class="col-6 col-md-4 col-lg-3">
+      <img src="img/c5e6a63c-7008-4895-ac20-065ca855cfa8.jpg" class="img-fluid rounded shadow-sm" alt="">
+    </div>
+   
+  </div>
+</section>
+
+</div>
+
+
+
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+
+
+<section id="services" class="py-5">
+  <div class="container">
+    <div class="row text-center mb-4">
+      <div class="col-md-8 mx-auto">
+        <h2>Our Services</h2>
+        <p class="text-muted">We offer modern web design, development and marketing solutions.</p>
+      </div>
+    </div>
+
+    <!-- الصف الأول -->
+    <div class="row g-4">
+      <div class="col-md-4 text-center">
+        <div class="p-4 rounded">
+          <div class="service-icon mb-3">&#9881;</div>
+          <h5>Design</h5>
+          <p class="text-muted small">Pixel-perfect UI and responsive layouts.</p>
+        </div>
+      </div>
+      <div class="col-md-4 text-center">
+        <div class="p-4 rounded">
+          <div class="service-icon mb-3">&#128187;</div>
+          <h5>Development</h5>
+          <p class="text-muted small">Fast, accessible and maintainable code.</p>
+        </div>
+      </div>
+      <div class="col-md-4 text-center">
+        <div class="p-4 rounded">
+          <div class="service-icon mb-3">&#128640;</div>
+          <h5>Marketing</h5>
+          <p class="text-muted small">Grow your audience with proven strategies.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- الصف الثاني -->
+    <div class="row g-4 mt-3">
+      <div class="col-md-4 text-center">
+        <div class="p-4 rounded">
+          <div class="service-icon mb-3">&#128241;</div>
+          <h5>Strategy</h5>
+          <p class="text-muted small">Plan and analyze with data-driven decisions.</p>
+        </div>
+      </div>
+      <div class="col-md-4 text-center">
+        <div class="p-4 rounded">
+          <div class="service-icon mb-3">&#128100;</div>
+          <h5>Customer</h5>
+          <p class="text-muted small">Support and engagement that builds loyalty.</p>
+        </div>
+      </div>
+      <div class="col-md-4 text-center">
+        <div class="p-4 rounded">
+          <div class="service-icon mb-3">&#128221;</div>
+          <h5>Content</h5>
+          <p class="text-muted small">Create compelling stories and visuals.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+            <section class="band">
+                <div class="overlay text-center">
+                    <div class="container">
+                        <h4 class="mb-3">We make beautiful designs</h4>
+                        <p class="lead">A small description that sits on top of a wide background image.</p>
+                    </div>
+                </div>
+            </section>
+
+        
+        <section id="team" class="py-5 bg-light">
+            <div class="container">
+                <div class="row text-center mb-4">
+                    <div class="col-md-8 mx-auto">
+                        <h2>Meet the Team</h2>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-sm-6 col-md-3 text-center">
+                        <img src="https://picsum.photos/seed/a/200/200" class="mb-3" alt="">
+                        <h6>Jane Doe</h6>
+                        <small class="text-muted">Designer</small>
+                    </div>
+                    <div class="col-sm-6 col-md-3 text-center">
+                        <img src="https://picsum.photos/seed/b/200/200" class="mb-3" alt="">
+                        <h6>John Smith</h6>
+                        <small class="text-muted">Developer</small>
+                    </div>
+                    <div class="col-sm-6 col-md-3 text-center">
+                        <img src="https://picsum.photos/seed/c/200/200" class="mb-3" alt="">
+                        <h6>Mary Johnson</h6>
+                        <small class="text-muted">Marketer</small>
+                    </div>
+                    <div class="col-sm-6 col-md-3 text-center">
+                        <img src="https://picsum.photos/seed/d/200/200" class="mb-3" alt="">
+                        <h6>Alex Lee</h6>
+                        <small class="text-muted">Photographer</small>
+                    </div>
+                     <div class="row g-4">
+                    <div class="col-sm-6 col-md-3 text-center">
+                        <img src="https://picsum.photos/seed/a/200/200" class="mb-3" alt="">
+                        <h6>Jane Doe</h6>
+                        <small class="text-muted">Designer</small>
+                    </div>
+                    <div class="col-sm-6 col-md-3 text-center">
+                        <img src="https://picsum.photos/seed/b/200/200" class="mb-3" alt="">
+                        <h6>John Smith</h6>
+                        <small class="text-muted">Developer</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+          
+            <section class="py-5">
+                <div class="container text-center stats">
+                    <div class="row">
+                        <div class="col-md-4"><div class="stat">Projects<br><strong>120+</strong></div></div>
+                        <div class="col-md-4"><div class="stat">Clients<br><strong>75+</strong></div></div>
+                        <div class="col-md-4"><div class="stat">Awards<br><strong>15</strong></div></div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact" class="py-5 bg-light">
+                <div class="container">
+                    <div class="row justify-content-center">
+                        <div class="col-md-8">
+                            <div class="contact-card">
+                                <h4 class="mb-3">Contact Us</h4>
+                                <p class="text-muted">Send us a message and we'll reply shortly.</p>
+                                <form id="contactForm">
+                                    <div class="mb-3"><input class="form-control" name="name" placeholder="Name" required></div>
+                                    <div class="mb-3"><input class="form-control" type="email" name="email" placeholder="Email" required></div>
+                                    <div class="mb-3"><textarea class="form-control" name="message" rows="4" placeholder="Message" required></textarea></div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div class="text-muted small">Or call (123) 456-7890</div>
+                                        <button class="btn btn-success" type="submit">Send Message</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+       
+        <footer>
+            <div class="container text-center">
+                <div class="row">
+                    <div class="col-md-6">&copy; 2025 Creative Agency</div>
+                    <div class="col-md-6 text-md-end"><a href="#" class="text-decoration-none text-muted">Privacy</a> &nbsp; <a href="#" class="text-decoration-none text-muted">Terms</a></div>
+                </div>
+            </div>
+        </footer>
+
+      
+        <script src="js/bootstrap.bundle.min.js"></script>
+            
+            <div class="modal fade" id="lightboxModal" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-xl modal-dialog-centered">
+                    <div class="modal-content bg-transparent border-0">
+                        <div class="modal-body text-center p-0">
+                            <img src="" class="modal-img" id="lightboxImage" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <script>
+               
+                document.querySelectorAll('a[href^="#"]').forEach(a=>{
+                    a.addEventListener('click',function(e){
+                        const target = document.querySelector(this.getAttribute('href'));
+                        if(target){ e.preventDefault(); target.scrollIntoView({behavior:'smooth', block:'start'}); }
+                    });
+                });
+
+              
+                const navbar = document.querySelector('.navbar');
+                const hero = document.querySelector('.hero');
+                function onScroll(){
+                    if(window.scrollY > (hero ? hero.offsetHeight - 80 : 50)){
+                        navbar.classList.add('navbar-scrolled');
+                    } else {
+                        navbar.classList.remove('navbar-scrolled');
+                    }
+                }
+                window.addEventListener('scroll', onScroll);
+                onScroll();
+
+               
+                const lightboxModal = new bootstrap.Modal(document.getElementById('lightboxModal'));
+                document.querySelectorAll('.gallery img').forEach(img=>{
+                    img.style.cursor = 'pointer';
+                    img.addEventListener('click', ()=>{
+                        document.getElementById('lightboxImage').src = img.src;
+                        lightboxModal.show();
+                    });
+                });
+
+                
+                const observer = new IntersectionObserver((entries)=>{
+                    entries.forEach(entry=>{
+                        if(entry.isIntersecting){ entry.target.classList.add('visible'); observer.unobserve(entry.target); }
+                    });
+                }, {threshold:0.12});
+                document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+              
+                const contactForm = document.getElementById('contactForm');
+                contactForm.addEventListener('submit', function(e){
+                    e.preventDefault();
+                    const form = e.target;
+                    const name = form.name.value.trim();
+                    const email = form.email.value.trim();
+                    const message = form.message.value.trim();
+                    if(!name || !email || !message){ alert('Please fill all fields'); return; }
+                    const btn = form.querySelector('button[type=submit]');
+                    btn.disabled = true; btn.innerText = 'Sending...';
+                  
+                    setTimeout(()=>{
+                        alert('Thanks, ' + name + '! Your message has been received.');
+                        form.reset(); btn.disabled = false; btn.innerText = 'Send Message';
+                    }, 900);
+                });
+            </script>
+</body>
+</html>
